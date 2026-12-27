@@ -8194,5 +8194,17 @@
     "tbt_status": "good",
     "fcp_ms": 5409,
     "classify_inp_ms": 0
+  },
+  {
+    "date": "2026-12-27",
+    "branch": "main",
+    "lcp_ms": 9135,
+    "lcp_status": "poor",
+    "cls": 0,
+    "cls_status": "good",
+    "tbt_ms": 0,
+    "tbt_status": "good",
+    "fcp_ms": 5534,
+    "classify_inp_ms": 0
   }
 ]
